@@ -12,3 +12,5 @@ Basic steps are as follows:
 * Enter the "Variable name" OPENSSL_CONF
 * Enter the "Variable value". e.g - C:\wamp\bin\apache\Apache2.2.17\conf\openssl.cnf
 * Click "OK" and close all the windows and RESTART your computer.
+
+Reference: https://www.devdungeon.com/content/how-use-ssl-sockets-php
